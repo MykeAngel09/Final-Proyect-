@@ -1,0 +1,121 @@
+<section id="resume" class="section">
+  <h2>Résumé</h2>
+
+  <div class="resume-header">
+    <div class="resume-name">Miguel Ángel Banda Rojas</div>
+    <div class="resume-meta">
+      Business Administration &amp; Business Analytics Student
+      <span class="dot">•</span>
+      <a href="tel:13236401077" class="resume-link">(323) 640-1077</a>
+      <span class="dot">•</span>
+      <a href="mailto:Myke.barandaa@gmail.com" class="resume-link">Myke.barandaa@gmail.com</a>
+      <span class="dot">•</span>
+      California, USA
+    </div>
+  </div>
+
+  <h3>Professional Summary</h3>
+  <p>
+    Driven Business Administration student pursuing a Bachelor's degree with an emphasis in Business Analytics
+    at Pacific States University. Demonstrates a strong passion for applying data-driven insights to optimize
+    operational workflows, evaluate cost efficiencies, and support strategic financial decision-making.
+    Seeking an internship or entry-level position in Operations Analytics, Business Analytics, or Finance
+    Analytics to contribute quantitative skills and structured problem-solving to high-impact teams.
+  </p>
+
+  <h3>Education</h3>
+  <div class="resume-card">
+    <div class="resume-card-title">Pacific States University</div>
+    <div class="resume-card-subtitle">Bachelor of Business Administration (B.B.A.) — Emphasis in Business Analytics</div>
+    <div class="resume-card-location">California, USA</div>
+    <p class="resume-small">
+      Relevant Coursework: Business Analytics, Statistics for Business, Operations Management, Business Finance,
+      Data Analysis &amp; Financial Modeling, Business Strategy, Introduction to Algorithms.
+    </p>
+  </div>
+
+  <h3>Skills &amp; Core Competencies</h3>
+  <div class="resume-grid">
+    <div class="resume-card">
+      <div class="resume-card-title">Business &amp; Operations Analytics</div>
+      <ul class="resume-list">
+        <li>KPI Development</li>
+        <li>Process Improvement</li>
+        <li>Operational Metrics</li>
+        <li>Financial Analysis</li>
+      </ul>
+    </div>
+
+    <div class="resume-card">
+      <div class="resume-card-title">Technical Tools</div>
+      <ul class="resume-list">
+        <li>Advanced Excel (PivotTables, VLOOKUP, XLOOKUP)</li>
+        <li>SQL</li>
+        <li>Python</li>
+        <li>Power BI</li>
+        <li>Tableau</li>
+        <li>Google Sheets</li>
+      </ul>
+    </div>
+
+    <div class="resume-card">
+      <div class="resume-card-title">Analytical Competencies</div>
+      <ul class="resume-list">
+        <li>Data Modeling</li>
+        <li>Forecasting Basics</li>
+        <li>Trend &amp; Cohort Analysis</li>
+        <li>Cost Evaluation</li>
+      </ul>
+    </div>
+
+    <div class="resume-card">
+      <div class="resume-card-title">Professional Skills</div>
+      <ul class="resume-list">
+        <li>Structured Problem-Solving</li>
+        <li>Stakeholder Communication</li>
+        <li>Executive Reporting</li>
+        <li>Visual Storytelling</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Academic Experience &amp; Applied Analytics Projects</h3>
+  <div class="resume-card">
+    <div class="resume-card-title">Business Analytics &amp; Operations Project Hands-On</div>
+    <div class="resume-card-subtitle">Student Data Analyst — Pacific States University</div>
+
+    <ul class="resume-list">
+      <li>
+        <strong>Data Analysis &amp; Optimization:</strong> Analyzed operational and financial datasets to identify key industry trends,
+        operational bottlenecks, and cost-reduction opportunities.
+      </li>
+      <li>
+        <strong>Dashboard Development:</strong> Designed interactive dashboards and analytical reports using Excel and BI tools
+        to track performance metrics, supporting data-driven managerial decision-making.
+      </li>
+      <li>
+        <strong>Financial &amp; Cost Evaluation:</strong> Assisted in evaluating operational efficiency, budgetary inputs, and cost structures
+        to formulate actionable business recommendations.
+      </li>
+      <li>
+        <strong>Statistical Modeling:</strong> Applied core statistical techniques and algorithmic reasoning (Divide-and-Conquer,
+        sorting efficiency analysis) to measure business results and optimize data workflows.
+      </li>
+      <li>
+        <strong>Reporting &amp; Communication:</strong> Synthesized complex quantitative findings into concise executive summaries and
+        visual presentations for peer and faculty review.
+      </li>
+      <li>
+        <strong>Data Quality Assurance:</strong> Supported systematic data cleaning, collection, and structuring to enhance database
+        reporting accuracy and integrity.
+      </li>
+    </ul>
+  </div>
+
+  <!-- Si tienes tu resume ya como PDF, deja el link. Si no, puedes borrar este botón. -->
+  <div class="resume-actions">
+    <a class="primary-btn" href="resume.pdf" target="_blank" rel="noopener">
+      View My Résumé (PDF)
+    </a>
+  </div>
+</section>

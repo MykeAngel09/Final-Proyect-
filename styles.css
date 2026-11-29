@@ -1,147 +1,165 @@
+/* ===== Resume (Dark Theme) ===== */
 :root{
-  --bg:#0b1220;
-  --panel:#121a2b;
-  --text:#e7eefc;
-  --muted:#a9b4d0;
-  --accent:#4ea1ff;
-  --accent2:#8b5cf6;
+  --bg-0:#0B1220;
+  --bg-1:#0F1B33;
+  --card:#101F3B;
+  --card-2:#0D1931;
+  --text:#EAF0FF;
+  --muted:#AEB9D6;
+  --line:rgba(255,255,255,.10);
+  --accent:#4DA3FF;
+  --accent-2:#7C5CFF;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
 }
 
-*{box-sizing:border-box}
-body{
-  margin:0;
-  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-  background: linear-gradient(180deg, #0b1220, #070b14);
-  color: var(--text);
+#resume.section{
+  background: linear-gradient(180deg, rgba(77,163,255,.08), transparent 60%),
+              radial-gradient(800px 400px at 20% 0%, rgba(124,92,255,.12), transparent 60%),
+              var(--bg-0);
+  border-top: 1px solid var(--line);
 }
 
-.site-header{
-  position: sticky;
-  top: 0;
+#resume .resume-header{
   display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding: 14px 18px;
-  background: rgba(11,18,32,0.75);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-  z-index: 10;
-}
-
-.brand{font-weight:800; letter-spacing:0.2px}
-
-.nav{
-  display:flex;
+  flex-wrap:wrap;
   gap:16px;
+  align-items:flex-end;
+  justify-content:space-between;
+  margin-bottom:18px;
 }
 
-.nav a{
+#resume .resume-name{
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  font-weight: 800;
+  letter-spacing: .3px;
+  color: var(--text);
+}
+
+#resume .resume-meta{
   color: var(--muted);
+  font-size: .98rem;
+  line-height: 1.4;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+  justify-content:flex-end;
+}
+
+#resume .resume-meta .dot{
+  color: rgba(255,255,255,.25);
+}
+
+#resume .resume-link{
+  color: var(--accent);
   text-decoration:none;
-  padding: 8px 10px;
-  border-radius: 10px;
+  border-bottom:1px solid rgba(77,163,255,.35);
+}
+#resume .resume-link:hover{
+  color:#CFE8FF;
+  border-bottom-color: rgba(207,232,255,.65);
 }
 
-.nav a:hover{
+#resume h3{
+  margin: 22px 0 12px;
+  font-size: 1.05rem;
   color: var(--text);
-  background: rgba(78,161,255,0.12);
+  letter-spacing: .2px;
 }
 
-.menu-btn{
-  display:none;
-  font-size: 20px;
-  background: transparent;
-  color: var(--text);
-  border: 1px solid rgba(255,255,255,0.15);
-  border-radius: 10px;
-  padding: 8px 10px;
+#resume p{
+  color: var(--muted);
+  line-height: 1.7;
+  margin: 0;
 }
 
-.section{
-  max-width: 980px;
-  margin: 0 auto;
-  padding: 38px 18px;
-}
-
-.section h1, .section h2{margin-top:0}
-.card{
-  background: var(--panel);
-  border: 1px solid rgba(255,255,255,0.10);
-  border-radius: 16px;
-  padding: 16px;
-  margin-bottom: 18px;
-}
-
-.grid{
-  display:grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.project-card{
-  background: var(--panel);
-  border: 1px solid rgba(255,255,255,0.10);
-  border-radius: 16px;
-  padding: 16px;
-}
-
-.project-card ul{margin: 10px 0 14px 18px; color: var(--muted)}
-.project-card p{color: var(--muted)}
-.links{display:flex; gap:10px; flex-wrap:wrap; margin-bottom: 10px}
-.links a{color: var(--accent); text-decoration:none; border: 1px solid rgba(78,161,255,0.35); padding:6px 10px; border-radius: 12px}
-.links a:hover{background: rgba(78,161,255,0.12)}
-
-.open-btn{
-  width: 100%;
-  background: linear-gradient(90deg, var(--accent), var(--accent2));
-  border: none;
-  color: white;
-  font-weight: 700;
-  padding: 10px 12px;
-  border-radius: 12px;
-  cursor:pointer;
-}
-
-.selection-message{
-  margin-top: 14px;
-  color: var(--text);
-  font-weight: 600;
-}
-
-.hint{color: var(--muted); font-size: 14px}
-
-.primary-btn{
-  display:inline-block;
-  background: linear-gradient(90deg, var(--accent), var(--accent2));
-  color:white;
-  text-decoration:none;
-  font-weight:800;
-  padding: 12px 16px;
+#resume .resume-card{
+  background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
+  border: 1px solid var(--line);
   border-radius: 14px;
-  border: 1px solid rgba(255,255,255,0.18);
+  padding: 16px;
+  box-shadow: var(--shadow);
 }
 
-.footer{
-  padding: 18px;
+#resume .resume-card-title{
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+#resume .resume-card-subtitle{
   color: var(--muted);
-  text-align:center;
-  border-top: 1px solid rgba(255,255,255,0.08);
+  font-weight: 600;
+  margin-bottom: 10px;
 }
 
-@media (max-width: 720px){
-  .menu-btn{display:block}
-  .nav{
-    display:none;
-    position:absolute;
-    top: 58px;
-    right: 18px;
-    flex-direction:column;
-    background: rgba(18,26,43,0.95);
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 16px;
-    padding: 10px;
-    width: min(220px, 80vw);
-  }
-  .nav.open{display:flex}
-  .grid{grid-template-columns: 1fr}
+#resume .resume-card-location{
+  color: rgba(77,163,255,.95);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+#resume .resume-small{
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+#resume .resume-actions{
+  margin-top: 16px;
+}
+
+/* Skills grid */
+#resume .resume-grid{
+  display:grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 14px;
+}
+
+@media (max-width: 820px){
+  #resume .resume-grid{ grid-template-columns: 1fr; }
+}
+
+/* Lists */
+#resume .resume-card .resume-list{
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+#resume .resume-card .resume-list li{
+  color: var(--muted);
+  padding: 8px 10px;
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(13,25,49,.55);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+#resume .resume-card .resume-list li::before{
+  content:"";
+  position:absolute;
+  left:10px;
+  top:50%;
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  transform: translateY(-50%);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: 0 0 0 3px rgba(77,163,255,.15);
+}
+
+#resume .resume-card .resume-list li{
+  padding-left: 30px;
+}
+
+/* Make section headings match style */
+#resume h2{
+  color: var(--text);
+  font-size: 1.35rem;
+  margin-bottom: 6px;
+}
+
+#resume .section{
+  color: var(--text);
 }
